@@ -1,0 +1,15 @@
+{
+  "name": "Yokapi, Yokai contro Umani",
+  "short_name": "Yokapi",
+  "description": "L'hai evocato? Te lo tieni!",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1e2350",
+  "theme_color": "#1e2350",
+  "icons": [
+    {"src": "icona.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icona.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
